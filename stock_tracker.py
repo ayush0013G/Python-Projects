@@ -32,7 +32,4 @@ while True:
   print("Total Investment:", total_investment)
   print("-------------------------------")
 
-  with open("portfolio.txt", "w") as file:
-      file.write("Total Investment: " + str(total_investment))
-
-  print("Result saved successfully!")
+  print("Thank you for using Stock Portfolio Tracker!")
